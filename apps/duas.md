@@ -56,4 +56,6 @@ I made it because my duas were scattered everywhere, and I wanted my own collect
 
 Open it in your browser, or download it for your device from the releases page.
 
+On a computer: Windows has a setup `.exe`, macOS a `.dmg` (open it and drag Duas into Applications; right-click and choose Open the first time) and Linux an `.AppImage` (make it executable, then double-click it).
+
 Want an app like this for your masjid, community or your own collection? Contact me through my portfolio: https://p32929.github.io

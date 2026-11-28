@@ -56,7 +56,7 @@ On Android, Boom started as a simple app closer using Shizuku. It worked, but it
 
 ## Install
 
-Download `Boom-1.2.zip` from the download page, unzip it and move Boom to your Applications folder. The first time, right-click it and choose Open. It needs macOS 13 or newer, and macOS may ask you to allow it to control other apps (System Settings, Privacy & Security, Automation).
+Download `Boom-1.2-macos.dmg` from the download page, open it and drag Boom into your Applications folder. The first time, right-click it and choose Open. It needs macOS 13 or newer, and macOS may ask you to allow it to control other apps (System Settings, Privacy & Security, Automation).
 
 On Android, download the APK from the download page and open it to install (arm64-v8a for most phones). Then install Shizuku, start it, and allow Boom in Shizuku.
 

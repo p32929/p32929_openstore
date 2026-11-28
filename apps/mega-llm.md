@@ -63,9 +63,9 @@ Good to know: you need your own API key from a provider, or your own local AI se
 ## Install
 
 1. **Android:** download the APK from the download page and open it to install (arm64-v8a for most phones).
-2. **macOS:** download the macOS zip, unzip it, move Mega LLM to Applications, then right-click it and choose Open the first time.
-3. **Windows:** download the Windows zip, unzip it and run mega_llms.exe.
-4. **Linux:** download the Linux tar.gz, extract it and run the mega_llms file in the bundle folder.
+2. **macOS:** download the `.dmg`, open it and drag Mega LLM into Applications. The first time, right-click it and choose Open.
+3. **Windows:** download the setup `.exe` and run it. It adds Mega LLM to the Start menu.
+4. **Linux:** download the `.AppImage`, make it executable (right-click, Properties, Allow running as program) and double-click it.
 5. **Chrome extension:** download the extension zip and unzip it. Open chrome://extensions, turn on Developer mode, press Load unpacked and choose the unzipped folder. Click its toolbar button to open it in the side panel.
 
 Want an AI app built around your own models? Contact me through my portfolio: https://p32929.github.io

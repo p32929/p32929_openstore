@@ -62,4 +62,6 @@ Great for children learning their sums, for parents and teachers, and for adults
 
 Play it in the browser, or install it on Android, Windows, macOS, Linux or iPhone. Chromebook files are on the [download page](https://github.com/p32929/mathfinity/releases/latest).
 
+On a computer: Windows has a setup `.exe`, macOS a `.dmg` (open it and drag MathFinity into Applications; right-click and choose Open the first time) and Linux an `.AppImage` (make it executable, then double-click it).
+
 Want a learning game for your child or your students? Contact me through my portfolio: https://p32929.github.io
