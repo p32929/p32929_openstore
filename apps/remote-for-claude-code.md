@@ -7,6 +7,12 @@ screenshots:
   - screenshots/remote-for-claude-code/3.png
   - screenshots/remote-for-claude-code/4.png
   - screenshots/remote-for-claude-code/5.png
+  - screenshots/remote-for-claude-code/6.png
+  - screenshots/remote-for-claude-code/7.png
+  - screenshots/remote-for-claude-code/8.png
+  - screenshots/remote-for-claude-code/9.png
+  - screenshots/remote-for-claude-code/10.png
+  - screenshots/remote-for-claude-code/11.png
 category: Developer Tools
 kind: personal
 featured: true
