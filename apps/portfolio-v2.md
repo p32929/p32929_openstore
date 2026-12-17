@@ -16,7 +16,7 @@ platforms:
   Web: https://p32929.github.io/portfolio-v2/
 ---
 
-> **An older version.** [Fayaz Bin Salam Portfolio v3](https://openstore.pfay.workers.dev/app/p32929/portfolio-v3) is the portfolio I use today.
+> **An older version.** [Fayaz Bin Salam Portfolio v3](https://openstore.cc.cd/app/p32929/portfolio-v3) is the portfolio I use today.
 
 Fayaz Bin Salam Portfolio v2 is a free developer portfolio template. Building a personal site from scratch can take days of layout and design work before you even add your projects. With this one you fork the repository, put your details in a single file, and your portfolio is live on GitHub Pages a few minutes later.
 

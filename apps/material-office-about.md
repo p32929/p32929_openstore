@@ -15,7 +15,7 @@ platforms:
   Library: https://github.com/p32929/MaterialOfficeAbout
 ---
 
-> **An older version.** This is the 2019 Java version. [Office About](https://openstore.pfay.workers.dev/app/p32929/office-about) 2.0.0 is the newer one, rewritten in 2026 in Kotlin with Material 3 and light and dark mode, using the same kind of JSON file. This library is kept as it was.
+> **An older version.** This is the 2019 Java version. [Office About](https://openstore.cc.cd/app/p32929/office-about) 2.0.0 is the newer one, rewritten in 2026 in Kotlin with Material 3 and light and dark mode, using the same kind of JSON file. This library is kept as it was.
 
 MaterialOfficeAbout is a ready-made Material Design "About us" screen for Android apps made by a team. Every app needs one, and building it again for each app is a chore. Put your company logo, social links and team members in one JSON file you host, and the library shows them in a clean About screen. Change the file, and every app shows the new team, with no new release.
 

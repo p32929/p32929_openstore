@@ -1,11 +1,11 @@
 <h1 align="center">OpenStore</h1>
 <p align="center"><b>Software made by people, not app stores.</b><br>
 An open catalog of apps, tools and libraries. Every developer keeps their listing in their own GitHub repo.</p>
-<p align="center"><a href="https://openstore.pfay.workers.dev"><b>Open the store →</b></a> &nbsp;·&nbsp; <a href="https://openstore.pfay.workers.dev/add"><b>Add your apps</b></a> &nbsp;·&nbsp; <a href="https://openstore.pfay.workers.dev/why">Why OpenStore</a></p>
+<p align="center"><a href="https://openstore.cc.cd"><b>Open the store →</b></a> &nbsp;·&nbsp; <a href="https://openstore.cc.cd/add"><b>Add your apps</b></a> &nbsp;·&nbsp; <a href="https://openstore.cc.cd/why">Why OpenStore</a></p>
 
 <p align="center">
-  <a href="https://openstore.pfay.workers.dev"><img src="docs/store-desktop.png" alt="OpenStore on desktop" width="68%"></a>
-  <a href="https://openstore.pfay.workers.dev"><img src="docs/store-mobile.png" alt="OpenStore on mobile" width="22%"></a>
+  <a href="https://openstore.cc.cd"><img src="docs/store-desktop.png" alt="OpenStore on desktop" width="68%"></a>
+  <a href="https://openstore.cc.cd"><img src="docs/store-mobile.png" alt="OpenStore on mobile" width="22%"></a>
 </p>
 
 ## Why you might want this
@@ -44,9 +44,9 @@ platforms:
 What it does, in plain Markdown.
 ```
 
-`kind` is optional: what kind of project it is, in one word (`personal`, `client`, `company`, `group`, `open-source`…). Left out, nothing is assumed. Every app here has one, so [`/dev/p32929/personal.md`](https://openstore.pfay.workers.dev/dev/p32929/personal.md) lists only my own projects, and [`/dev/p32929.md?not=company`](https://openstore.pfay.workers.dev/dev/p32929.md?not=company) everything except company work.
+`kind` is optional: what kind of project it is, in one word (`personal`, `client`, `company`, `group`, `open-source`…). Left out, nothing is assumed. Every app here has one, so [`/dev/p32929/personal.md`](https://openstore.cc.cd/dev/p32929/personal.md) lists only my own projects, and [`/dev/p32929.md?not=company`](https://openstore.cc.cd/dev/p32929.md?not=company) everything except company work.
 
-`featured: true` is optional too (`true` or `false`; left out, not featured): my favourites get a Featured badge, and [`/dev/p32929.md?featured=true`](https://openstore.pfay.workers.dev/dev/p32929.md?featured=true) lists only them. README cards can show every featured app with `?n=all&featured=true` ("All matching" and "Featured only" in the [cards builder](https://openstore.pfay.workers.dev/cards?user=p32929&type=apps)), as on [my GitHub profile](https://github.com/p32929).
+`featured: true` is optional too (`true` or `false`; left out, not featured): my favourites get a Featured badge, and [`/dev/p32929.md?featured=true`](https://openstore.cc.cd/dev/p32929.md?featured=true) lists only them. README cards can show every featured app with `?n=all&featured=true` ("All matching" and "Featured only" in the [cards builder](https://openstore.cc.cd/cards?user=p32929&type=apps)), as on [my GitHub profile](https://github.com/p32929).
 
 ## This repo
 
@@ -62,7 +62,7 @@ node validate.mjs
 
 ## Links
 
-1. [OpenStore](https://openstore.pfay.workers.dev) and [my listing](https://openstore.pfay.workers.dev/dev/p32929)
+1. [OpenStore](https://openstore.cc.cd) and [my listing](https://openstore.cc.cd/dev/p32929)
 2. [Join the list](https://github.com/p32929/openstore_maintainers)
 3. [Bugs, ideas and questions](https://github.com/p32929/openstore_feedback)
 
@@ -72,7 +72,7 @@ Ideas and fixes are very welcome, thank you! Before you start on a pull request,
 
 ## You might also like
 
-<p><a href="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/0-dark.svg"><img src="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/0-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (1)"></picture></a><a href="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/1-dark.svg"><img src="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/1-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (2)"></picture></a><br><a href="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/2-dark.svg"><img src="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/2-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (3)"></picture></a><a href="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/3-dark.svg"><img src="https://openstore.pfay.workers.dev/more/p32929/p32929_openstore/personal/3-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (4)"></picture></a></p>
+<p><a href="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/0-dark.svg"><img src="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/0-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (1)"></picture></a><a href="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/1-dark.svg"><img src="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/1-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (2)"></picture></a><br><a href="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/2-dark.svg"><img src="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/2-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (3)"></picture></a><a href="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/3-dark.svg"><img src="https://openstore.cc.cd/more/p32929/p32929_openstore/personal/3-light.svg" width="50%" align="top" alt="More apps by p32929 on OpenStore (4)"></picture></a></p>
 
-<p><a href="https://p32929.github.io/share/?repo=p32929_openstore"><picture><source media="(prefers-color-scheme: dark)" srcset="https://p32929.github.io/readme/footer-share-dark.svg"><img src="https://p32929.github.io/readme/footer-share-light.svg" width="50%" align="top" alt="Share this project with your friends in one click"></picture></a><a href="https://p32929.github.io/support/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://p32929.github.io/readme/footer-support-dark.svg"><img src="https://p32929.github.io/readme/footer-support-light.svg" width="50%" align="top" alt="If you like my work and want to support me, feel free to support"></picture></a><br><a href="https://openstore.pfay.workers.dev/add"><picture><source media="(prefers-color-scheme: dark)" srcset="https://p32929.github.io/readme/footer-join-dark.svg"><img src="https://p32929.github.io/readme/footer-join-light.svg" width="100%" align="top" alt="Put your own apps on OpenStore: free, your listing lives in your own repo"></picture></a></p>
+<p><a href="https://p32929.github.io/share/?repo=p32929_openstore"><picture><source media="(prefers-color-scheme: dark)" srcset="https://p32929.github.io/readme/footer-share-dark.svg"><img src="https://p32929.github.io/readme/footer-share-light.svg" width="50%" align="top" alt="Share this project with your friends in one click"></picture></a><a href="https://p32929.github.io/support/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://p32929.github.io/readme/footer-support-dark.svg"><img src="https://p32929.github.io/readme/footer-support-light.svg" width="50%" align="top" alt="If you like my work and want to support me, feel free to support"></picture></a><br><a href="https://openstore.cc.cd/add"><picture><source media="(prefers-color-scheme: dark)" srcset="https://p32929.github.io/readme/footer-join-dark.svg"><img src="https://p32929.github.io/readme/footer-join-light.svg" width="100%" align="top" alt="Put your own apps on OpenStore: free, your listing lives in your own repo"></picture></a></p>
 

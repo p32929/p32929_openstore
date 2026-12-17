@@ -15,7 +15,7 @@ platforms:
   Web: https://p32929.github.io/portfolio-v1/
 ---
 
-> **My very first React portfolio project.** I made this in 2018 while I was just starting to learn React and trying things out. It looks a bit ugly today, but back then it looked okay to me for some reason :D I keep it as a piece of history, to remember how far I have come. [Fayaz Bin Salam Portfolio v2](https://openstore.pfay.workers.dev/app/p32929/portfolio-v2) is the newer and much nicer one, and [Fayaz Bin Salam Portfolio v3](https://openstore.pfay.workers.dev/app/p32929/portfolio-v3) is the one I use today.
+> **My very first React portfolio project.** I made this in 2018 while I was just starting to learn React and trying things out. It looks a bit ugly today, but back then it looked okay to me for some reason :D I keep it as a piece of history, to remember how far I have come. [Fayaz Bin Salam Portfolio v2](https://openstore.cc.cd/app/p32929/portfolio-v2) is the newer and much nicer one, and [Fayaz Bin Salam Portfolio v3](https://openstore.cc.cd/app/p32929/portfolio-v3) is the one I use today.
 
 Fayaz Bin Salam Portfolio v1 is a free single-page developer portfolio template made with React and Material UI. Making a portfolio site from scratch takes days of design and layout work. Here the layout is done: you fill in your own text and links, and it is ready to put online.
 

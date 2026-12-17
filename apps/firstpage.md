@@ -15,7 +15,7 @@ platforms:
   Web: https://p32929.github.io/FirstPage/
 ---
 
-> **An old project, from 2020.** It is kept as it was. [Home](https://openstore.pfay.workers.dev/app/p32929/home) is the newer version: a browser extension with a clock, search and your links on every new tab.
+> **An old project, from 2020.** It is kept as it was. [Home](https://openstore.cc.cd/app/p32929/home) is the newer version: a browser extension with a clock, search and your links on every new tab.
 
 FirstPage is a simple homepage for your browser with only your own links on it. Instead of the busy page your browser opens with, you get a plain grid of the sites you actually use, one click away. Add a link once and it is there every time you open the page.
 

@@ -56,6 +56,6 @@ OfficeAboutHelper(this, "https://example.com/team.json").showAboutActivity()
 
 Upgrading from 1.x? Your old JSON still works. See "Migrating from 1.x" on the GitHub page.
 
-The older 2019 Java version is [MaterialOfficeAbout](https://openstore.pfay.workers.dev/app/p32929/material-office-about).
+The older 2019 Java version is [MaterialOfficeAbout](https://openstore.cc.cd/app/p32929/material-office-about).
 
 Want a clean About screen for your team's apps? Contact me through my portfolio: https://p32929.github.io
