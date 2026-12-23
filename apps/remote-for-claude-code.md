@@ -20,26 +20,10 @@ summary: Control Claude Code on your computer from your Android phone. Start ses
 tags: [Claude Code, Remote control, AI coding, Mobile coding, Claude, Developer tools, QR pairing, Desktop app, Linux]
 
 platforms:
-  Android:
-    - version: "2.0.0"
-      date: 2026-11-27
-      changelog: New name, a desktop app for the server (no terminal or scripts), and a version check between phone and computer
-      url: https://github.com/p32929/p32929_openstore/releases/tag/remote-for-claude-code
-  MacOS:
-    - version: "2.0.0"
-      date: 2026-11-27
-      changelog: New desktop app to run the server, with a pairing QR code, status and log
-      url: https://github.com/p32929/p32929_openstore/releases/tag/remote-for-claude-code
-  Windows:
-    - version: "2.0.0"
-      date: 2026-11-27
-      changelog: New desktop app to run the server, with a pairing QR code, status and log
-      url: https://github.com/p32929/p32929_openstore/releases/tag/remote-for-claude-code
-  Linux:
-    - version: "2.0.0"
-      date: 2026-11-27
-      changelog: New desktop app to run the server, with a pairing QR code, status and log
-      url: https://github.com/p32929/p32929_openstore/releases/tag/remote-for-claude-code
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  MacOS: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  Windows: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  Linux: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Remote for Claude Code lets you use Claude Code on your computer from your Android phone, so you can keep a coding session going, answer its questions and approve its actions when you are away from your desk. Browse your project folders, start or resume sessions and chat with Claude Code, right from your phone.

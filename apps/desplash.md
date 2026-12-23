@@ -15,11 +15,7 @@ summary: Free HD wallpaper app for Android with Unsplash photos. Browse by topic
 tags: [Wallpapers, HD wallpapers, Auto wallpaper changer, Unsplash, Backgrounds, Personalization, Android]
 
 platforms:
-  Android:
-    - version: "2.0.0"
-      date: 2026-11-16
-      changelog: New design, with topics, search, favourites, auto change, quality options, light and dark mode, no ads
-      url: https://github.com/p32929/p32929_openstore/releases/tag/desplash
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 > **An old app, revived.** This app was first made around 2019 and was on Google Play until the account was closed. In 2026 it was rebuilt for modern Android phones with a new design, mainly to show it again. Please don't expect it to be actively maintained.

@@ -18,11 +18,7 @@ tags: [Chess, Learn chess, Chess puzzles, Chess engine, Offline game, Board game
 website: https://mephisto-chess.pfay.workers.dev/
 
 platforms:
-  Android:
-    - version: "1.0.1"
-      date: 2026-11-17
-      changelog: Much smaller download, about 8 MB instead of 55 MB. Pick the arm64 file for most phones
-      url: https://github.com/p32929/p32929_openstore/releases/tag/mephisto-chess
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
   Web: https://mephisto-chess.pfay.workers.dev/
 ---
 

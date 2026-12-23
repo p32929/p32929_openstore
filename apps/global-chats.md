@@ -15,11 +15,7 @@ summary: Anonymous chat rooms for every country. Join in one tap with no sign-up
 tags: [Anonymous chat, Chat rooms, Country chat, Global chat, No sign-up, End-to-end encrypted, Private chat, Talk to strangers, Android]
 
 platforms:
-  Android:
-    - version: "1.0.0"
-      date: 2026-11-27
-      changelog: First release, with a Global room, a room for every country, encrypted private chats, reporting and blocking
-      url: https://github.com/p32929/p32929_openstore/releases/tag/global-chats
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Global Chats is an anonymous chat app with a room for every country, so you can talk with people in your country and around the world without making an account. Tap once to join, get a random name, and start chatting.

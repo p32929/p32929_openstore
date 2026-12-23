@@ -14,11 +14,7 @@ summary: Back up and restore your contacts, call logs and SMS with your Google a
 tags: [Contacts backup, SMS backup, Call log backup, Restore contacts, Backup and restore, New phone, Google sign-in, Firebase, Free]
 
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: Rebuilt from scratch with a new design, Google sign-in, a working contacts restore and no duplicates
-      url: https://github.com/p32929/p32929_openstore/releases/tag/fcloud
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 FCloud is a free app to back up and restore your contacts, call logs and text messages (SMS), so you get them back after you reset your phone or move to a new one. Sign in with Google, choose what to back up, and press Back up now. On the new phone, sign in again, pick a backup and restore it.

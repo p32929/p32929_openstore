@@ -12,15 +12,7 @@ summary: Free offline CGPA calculator for university students. Add credits and G
 tags: [CGPA calculator, GPA calculator, University, Students, Grades, Offline, Android]
 
 platforms:
-  Android:
-    - version: "1.0.0"
-      date: 2023-09-11
-      changelog: The 2023 version, kept as it was. Tap a row to edit or delete it, save results by name and open them later
-      url: https://github.com/p32929/p32929_openstore/releases/tag/cgpa-calculator
-    - version: "2.0.2"
-      date: 2022-06-17
-      changelog: The original APK from Google Play
-      url: https://github.com/p32929/p32929_openstore/releases/tag/cgpa-calculator
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 > **An old app.** This is the 2023 version of CGPA Calculator, uploaded as it was, with no changes. The earlier Google Play version is on the same download page. Please don't expect it to be actively maintained.

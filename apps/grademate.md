@@ -14,11 +14,7 @@ summary: Free GPA and CGPA calculator for students, with SSC/HSC GPA, percentage
 tags: [GPA calculator, CGPA calculator, SSC HSC GPA, Grade calculator, Percentage calculator, Weighted average, UK degree class, Students, Offline, Android]
 
 platforms:
-  Android:
-    - version: "1.0.0"
-      date: 2026-11-27
-      changelog: First release, with GPA and CGPA by semester, SSC/HSC GPA, percentage, weighted average, UK degree class, targets, retakes and conversions
-      url: https://github.com/p32929/p32929_openstore/releases/tag/grademate
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 GradeMate is a free GPA and CGPA calculator for students anywhere, so you don't have to guess which formula your school uses or work it out by hand. Pick the method your school uses, enter your grades, and get the result.

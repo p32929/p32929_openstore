@@ -16,31 +16,11 @@ summary: One AI chat app for OpenAI, Claude, Gemini, Ollama, LM Studio and any O
 tags: [AI chat, LLM client, ChatGPT, Claude, Gemini, Ollama, LM Studio, OpenRouter, Bring your own key, Chrome extension]
 
 platforms:
-  Android:
-    - version: "1.0.3"
-      date: 2026-11-28
-      changelog: First release
-      url: https://github.com/p32929/p32929_openstore/releases/tag/mega-llm
-  MacOS:
-    - version: "1.0.3"
-      date: 2026-11-28
-      changelog: First release
-      url: https://github.com/p32929/p32929_openstore/releases/tag/mega-llm
-  Windows:
-    - version: "1.0.3"
-      date: 2026-11-28
-      changelog: First release
-      url: https://github.com/p32929/p32929_openstore/releases/tag/mega-llm
-  Linux:
-    - version: "1.0.3"
-      date: 2026-11-28
-      changelog: First release
-      url: https://github.com/p32929/p32929_openstore/releases/tag/mega-llm
-  Extension:
-    - version: "1.0.3"
-      date: 2026-11-28
-      changelog: First release, opens in Chrome's side panel
-      url: https://github.com/p32929/p32929_openstore/releases/tag/mega-llm
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  MacOS: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  Windows: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  Linux: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  Extension: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Mega LLM is one AI chat app for all your AI models: OpenAI (ChatGPT models), Anthropic (Claude), Google Gemini, and any OpenAI-compatible server such as OpenRouter, Groq, Mistral, DeepSeek, xAI, Together, Ollama, LM Studio or your own vLLM. You bring your own API keys and pick your own models, on your phone, your computer or in Chrome.

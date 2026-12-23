@@ -15,11 +15,7 @@ summary: Plant and tree guide in Bengali. Learn the names and uses of 49 trees, 
 tags: [Trees, Plants, Medicinal plants, Flowers, Bengali, Nature, Offline, Android]
 
 platforms:
-  Android:
-    - version: "2.0.0"
-      date: 2026-11-15
-      changelog: Rebuilt with a botanical design, categories, plant of the day, working pictures, light and dark mode
-      url: https://github.com/p32929/p32929_openstore/releases/tag/brikkho
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 > **An old app, revived.** This app was first made around 2019 at Rich IT (Rich Information Technology) and was on Google Play until the account was closed. In 2026 it was rebuilt for modern Android phones with a new design, mainly to show it again. Some content still comes from old online sources, so a few pictures or links may not work. Please don't expect it to be actively maintained.

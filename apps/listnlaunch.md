@@ -12,11 +12,7 @@ featured: true
 summary: Open any app even in ultra or maximum power saving mode. A fast floating app list with search, favourites, recent apps and widgets
 tags: [App launcher, Power saving mode, Battery saver, Ultra power saving, App drawer, Quick launch, Samsung, Android]
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: Favourites and recent apps on top, long-press to rename or hide apps, and a battery saver guide for each phone brand
-      url: https://github.com/p32929/p32929_openstore/releases/tag/listnlaunch
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 ListN'Launch is a small app launcher for Android that lets you open any app on your phone, even in ultra or maximum power saving mode, where the phone normally only lets you use a few apps. Add ListN'Launch to the allowed apps once, and from then on every app is one tap away in a fast floating list.

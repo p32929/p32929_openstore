@@ -15,11 +15,7 @@ summary: Free buy and sell app for Bangladesh. Post an ad with no signup, browse
 tags: [Buy and sell, Classifieds, Marketplace, Used phones, Bangladesh, Bangla, Android]
 
 platforms:
-  Android:
-    - version: "2.0.0"
-      date: 2026-11-15
-      changelog: Rebuilt as a showcase with sample ads, a new design, light and dark mode, no ads
-      url: https://github.com/p32929/p32929_openstore/releases/tag/buy-sell-bd
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 > **An old app, revived as a showcase.** This app was first made around 2019 and its online service has since closed. In 2026 it was rebuilt for modern Android phones with a new design, using sample data instead of a server, so you can see how it worked. Anything you post stays on your phone. Please don't expect it to be actively maintained.

@@ -12,11 +12,7 @@ summary: Simple meditation audio player. Add your own meditation or affirmation 
 tags: [Meditation, Meditation player, Affirmations, Audio playlist, Loop audio, Offline, Mindfulness, Relaxation]
 
 platforms:
-  Android:
-    - version: "1.0.0"
-      date: 2026-11-27
-      changelog: First release, with per-track repeats, playlists and background playback
-      url: https://github.com/p32929/p32929_openstore/releases/tag/megamind-meditation
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 MegaMind Meditation is a simple meditation audio player for Android that plays your own meditation, affirmation or relaxing audios back to back, so you can put together a full session and just press play. No searching for the next file in the middle of a meditation.

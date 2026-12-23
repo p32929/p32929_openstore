@@ -13,11 +13,7 @@ summary: AI chat app for Android where you get messages from anyone you describe
 tags: [AI chat, AI characters, Group chat, Role play, Bring your own key, OpenAI compatible, OpenRouter, Groq, Android]
 
 platforms:
-  Android:
-    - version: "1.0.0"
-      date: 2026-11-27
-      changelog: New version that works with any OpenAI-compatible AI service, with group chats, photos and an 18+ confirmation
-      url: https://github.com/p32929/p32929_openstore/releases/tag/bartabahok
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Bartabahok is an AI chat app for Android where you get messages from whoever you want, like a partner, a celebrity or a group of gamers, and they reply like real people texting you. You write who each person is and how they talk, and the app sends exactly that to the AI service you choose, with nothing added of its own.

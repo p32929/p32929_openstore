@@ -15,11 +15,7 @@ summary: Fast Bengali phonetic keyboard for Android. Type ami and get আমি,
 tags: [Bengali keyboard, Bangla keyboard, Phonetic typing, Avro style, Swipe typing, Word suggestions, Private keyboard, Offline, Android]
 
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: Rebuilt to be fast, with a new phonetic engine, new design, suggestions, swipe typing and no internet permission
-      url: https://github.com/p32929/p32929_openstore/releases/tag/fay-keyboard
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Fay Keyboard (ফে কীবোর্ড) is a Bengali phonetic keyboard for Android: you type Bengali the way you say it in English letters, like ami for আমি or kemon acho for কেমন আছো, and it writes Bengali as you go, without lag. It types English too.

@@ -15,11 +15,7 @@ summary: Phone addiction app that locks your phone for the time you choose. Stop
 tags: [Phone addiction, Screen time, Digital detox, Focus, Study, Sleep, Phone lock timer, Android]
 
 platforms:
-  Android:
-    - version: "2.0.1"
-      date: 2026-11-16
-      changelog: New name (was Sleepy - Addiction Controller). Rebuilt with a gentle mode, daily quiet hours, stats, light and dark mode, no ads
-      url: https://github.com/p32929/p32929_openstore/releases/tag/put-phone-down
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 > **An old app, revived.** This app was first made around 2019 and was on Google Play until the account was closed. In 2026 it was rebuilt for modern Android phones with a new design, mainly to show it again. Please don't expect it to be actively maintained.

@@ -14,11 +14,7 @@ summary: Daily to-do list widget for Android. Tick off things you do every day o
 tags: [To-do widget, Daily checklist, Habit tracker, Home screen widget, Daily routine, To-do list, Offline, Productivity]
 
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: Rebuilt with a new design, several lists, a new home screen widget and a daily reset time per list
-      url: https://github.com/p32929/p32929_openstore/releases/tag/daily-todos
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Daily Todos is a simple to-do list widget for Android for the things you do every day, like drinking water, stretching or reading. Tick them off right on your home screen, and every night the ticks clear by themselves, so tomorrow starts fresh without you resetting anything.

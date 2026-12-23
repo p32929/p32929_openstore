@@ -15,11 +15,7 @@ summary: Paste anywhere on Android, even in apps and websites that block pasting
 tags: [Paste anywhere, Paste blocked, Clipboard keyboard, Clipboard history, Text snippets, Copy paste, Keyboard, Android]
 
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: New design, clipboard history (off by default) and pinned snippets
-      url: https://github.com/p32929/p32929_openstore/releases/tag/cut-copy-paste
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Cut Copy Paste lets you paste anywhere on Android, even in apps, forms and websites that block pasting. It is a small keyboard with Switch, Copy, Cut, Paste and Delete keys, and its Paste key types your clipboard into the field letter by letter, like a keyboard would.

@@ -13,11 +13,7 @@ featured: true
 summary: App blocker that keeps you motivated. Block distracting apps and see your own goal and photo every time you open one
 tags: [App blocker, Block apps, Focus, Motivation, Screen time, Digital wellbeing, Productivity, Goals, Android]
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: Rebuilt as a real per-app blocker with your goal on the block screen, daily limits, schedules and a streak
-      url: https://github.com/p32929/p32929_openstore/releases/tag/motivator
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Motivator is an app blocker for Android that also keeps you motivated: block the apps that distract you, and every time you open one you see your own goal, your photo and a short message asking if this gets you closer to it.

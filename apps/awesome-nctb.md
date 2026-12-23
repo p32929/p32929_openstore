@@ -14,11 +14,7 @@ summary: All NCTB textbooks for class 1 to 10 on your phone, Bangla and English 
 tags: [NCTB books, NCTB textbook PDF, Class 1 to 10, Bangladesh, Education, Students, Bangla, Android]
 
 platforms:
-  Android:
-    - version: "2.0.0"
-      date: 2026-11-15
-      changelog: Rebuilt with a built-in book reader, English versions, a downloads tab, light and dark mode
-      url: https://github.com/p32929/p32929_openstore/releases/tag/awesome-nctb
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 > **An old app, revived.** This app was first made around 2019 at Rich IT (Rich Information Technology) and was on Google Play until the account was closed. In 2026 it was rebuilt for modern Android phones with a new design, mainly to show it again. Some content still comes from old online sources, so a few pictures, videos or links may not work. Please don't expect it to be actively maintained.

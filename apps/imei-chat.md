@@ -14,11 +14,7 @@ summary: One global chat room with no sign-up. You are just your phone, every me
 tags: [Global chat, Anonymous chat, No sign-up, Chat room, Talk to strangers, Device ID, Phone model, Android]
 
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: Rebuilt from scratch as one global chat room with no login, showing each sender's phone brand, model and device ID
-      url: https://github.com/p32929/p32929_openstore/releases/tag/imei-chat
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 IMEI Chat is a global chat app with no sign-up, no email and no name: open it and you are in one chat room with everyone else who uses it, and you are known only by your phone.

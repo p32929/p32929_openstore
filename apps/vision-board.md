@@ -13,16 +13,8 @@ featured: true
 summary: Vision board app for your goals and dreams, on Android, Mac and web. Make boards of photos and words, play them as a slideshow and set them as your wallpaper
 tags: [Vision board, Goals, Manifestation, Motivation, Wallpaper, Slideshow, Affirmations, Widget, Android, macOS]
 platforms:
-  Android:
-    - version: "1.1.0"
-      date: 2026-12-09
-      changelog: App password lock, replace a photo on a slide, new icon
-      url: https://github.com/p32929/p32929_openstore/releases/tag/vision-board
-  MacOS:
-    - version: "1.1.0"
-      date: 2026-12-09
-      changelog: First Mac version
-      url: https://github.com/p32929/p32929_openstore/releases/tag/vision-board
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  MacOS: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
   Web:
     - version: "1.1.0"
       date: 2026-12-09

@@ -12,21 +12,9 @@ summary: Desktop app that builds and signs your Android apps (Flutter, React Nat
 tags: [Android build, APK, App Bundle, Keystore, Google Play, Flutter, Expo, Windows, macOS, Linux]
 
 platforms:
-  Windows:
-    - version: "1.0.1"
-      date: 2026-12-23
-      changelog: First Windows and Linux release, same features as the Mac app
-      url: https://github.com/p32929/p32929_openstore/releases/tag/apk-genup
-  MacOS:
-    - version: "1.0.1"
-      date: 2026-12-23
-      changelog: Light and dark themes, build history and insights
-      url: https://github.com/p32929/p32929_openstore/releases/tag/apk-genup
-  Linux:
-    - version: "1.0.1"
-      date: 2026-12-23
-      changelog: First Windows and Linux release, same features as the Mac app
-      url: https://github.com/p32929/p32929_openstore/releases/tag/apk-genup
+  Windows: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  MacOS: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
+  Linux: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 APK GenUp is a desktop app for Windows, Mac and Linux for building, signing and publishing Android apps without typing commands. Add your project, pick your signing key, press Build, and get a signed APK or App Bundle. It works with native Android, Flutter, React Native and Expo projects.

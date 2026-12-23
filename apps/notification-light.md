@@ -15,11 +15,7 @@ featured: true
 summary: A notification LED for phones that don't have one. Thin coloured lines show which apps have notifications while the screen is off
 tags: [Notification LED, Notification light, LED indicator, Always on display, Screen off, AMOLED, Notifications, Android]
 platforms:
-  Android:
-    - version: "2.0"
-      date: 2026-11-27
-      changelog: Renamed from noottiiff, with a new setup guide, a real icon, line colours from each app's icon and dark mode
-      url: https://github.com/p32929/p32929_openstore/releases/tag/notification-light
+  Android: https://raw.githubusercontent.com/p32929/p32929_openstore/main/unavailable.png
 ---
 
 Notification Light is a notification LED for Android phones that no longer have one. When the screen goes off, it shows a black screen with one thin coloured line for each app that has unread notifications, so you can see at a glance who is waiting without picking up your phone.
