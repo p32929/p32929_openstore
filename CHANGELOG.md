@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- inbox is now email_inbox: new name and links, new screenshots, and it runs fully on Cloudflare.
 - Boom is split into two apps: Boom (macOS) and Boom for Android.
 - 30 apps whose releases were removed now show the "Not available" image.
 - Links use the new store address, openstore.cc.cd.
