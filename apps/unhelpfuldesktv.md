@@ -26,7 +26,7 @@ Unhelpful Desk is a channel of funny videos with very bad advice for your tech. 
 
 ## Follow Unhelpful Desk
 
-[YouTube](https://www.youtube.com/@unhelpfuldesktv), [TikTok](https://www.tiktok.com/@unhelpfuldesktv), [Instagram](https://www.instagram.com/unhelpfuldesktv/), [Facebook](https://www.facebook.com/unhelpfuldesktv), [Threads](https://www.threads.com/@unhelpfuldesktv), [Pinterest](https://www.pinterest.com/unhelpfuldesktv/), [Tumblr](https://www.tumblr.com/unhelpfuldesktv), [LinkedIn](https://www.linkedin.com/in/unhelpfuldesktv/), [Medium](https://medium.com/@unhelpfuldesktv), [Dev.to](https://dev.to/unhelpfuldesktv), [Telegram](https://t.me/unhelpfuldesktv) and [Discord](https://discord.gg/xPVwhUertj).
+[YouTube](https://www.youtube.com/@unhelpfuldesktv), [TikTok](https://www.tiktok.com/@unhelpfuldesktv), [Instagram](https://www.instagram.com/unhelpfuldesktv/), [Facebook](https://www.facebook.com/unhelpfuldesktv), [Threads](https://www.threads.com/@unhelpfuldesktv), [Pinterest](https://www.pinterest.com/unhelpfuldesktv/), [Tumblr](https://www.tumblr.com/unhelpfuldesktv), [Medium](https://medium.com/@unhelpfuldesktv), [Dev.to](https://dev.to/unhelpfuldesktv), [Telegram](https://t.me/unhelpfuldesktv) and [Discord](https://discord.gg/xPVwhUertj).
 
 ## How it works
 
