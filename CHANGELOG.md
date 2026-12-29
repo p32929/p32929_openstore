@@ -15,7 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- CacheLine is now Unhelpful Desk: new name, text, links, icon and screenshots.
+- CacheLine is now Unhelpful Desk: new name, text, links, icon and screenshots, and a new store address, /app/p32929/unhelpfuldesktv. The old address /app/p32929/cacheline no longer works.
 - inbox is now email_inbox: new name and links, new screenshots, and it runs fully on Cloudflare.
 - Boom is split into two apps: Boom (macOS) and Boom for Android.
 - 30 apps whose releases were removed now show the "Not available" image.
